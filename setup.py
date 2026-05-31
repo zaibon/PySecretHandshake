@@ -32,7 +32,7 @@ tests_require = [
     'isort>=4.3.20',
     'pydocstyle==3.0.0',
     'pytest-cov==2.7.1',
-    'pytest==4.6.3',
+    'pytest==9.0.3',
     'pytest-asyncio==0.10.0',
     'pytest-mock==1.10.4'
 ]
